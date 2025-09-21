@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    width:auto;
+}
+
+.navbar-container{
+    display: flex;
+    margin-top:10px;
+
+}
+
+.links{
+    height: 40px;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    list-style-type: none;
+
+}
+ 
+.name{
+    font-family: cursive;
+    margin-left: 5px;
+}
+
+a{
+    text-decoration: none;
+    margin-left: 200px;
+    font-family: cursive;
+}
+
+.hero-section{
+    display: grid;
+    margin-top:40px;
+    grid-template-rows: 2fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  background: linear-gradient(135deg, #240810 0%, #fc9fe2 50%, #ff6b6b 100%);
+
+}
+
+.head{
+    font-family: cursive;
+    margin-left: 5px;
+    color: white;
+}
+
+#heart2{
+    font-family: cursive;
+    color: white;
+    margin-top: 10px;
+    margin-left:5px ;
+}
+
+.button{
+    height: 100px;
+    padding: 12px 40px;
+    display:flex;
+    justify-content:flex-end;
+    align-items: end;
+    margin-top: 150px;
+    margin-right: 5px;
+}
+
+.About-section{
+    display: grid;
+    margin-top:-5px;
+    grid-template-rows: 2fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+  background: linear-gradient(135deg,  #240810 0%,#fc9fe2 50%, #ff6b6b 100%);
+
+}
+
+#about{
+    color: white;
+    font-family: cursive;
+    margin-left: 5px;
+}
+
+#jhay{
+   margin-top:60px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-family: cursive;
+   color: white;
+}
+
+#heart{
+     font-family: cursive;
+   color: white;
+    
+}
+
+
+.Skills-section{
+     display: grid;
+    margin-top:-15px;
+    grid-template-rows: 2fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+  background: linear-gradient(135deg,  #240810 0%,#fc9fe2 50%, #ff6b6b 100%);
+
+}
+
+
+.first-grid{
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    grid-template-rows: 2fr 2fr;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.project-section{
+    display: grid;
+    margin-top:-15px;
+    grid-template-rows: 2fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+  background: linear-gradient(135deg,  #240810 0%,#fc9fe2 50%, #ff6b6b 100%);
+    
+}
+
+
+
+
+
+
+.contact-section{
+    display: grid;
+    margin-top:-15px;
+    grid-template-rows: 2fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+  background: linear-gradient(135deg,  #240810 0%,#fc9fe2 50%, #ff6b6b 100%);
+}
